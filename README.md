@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/repo-logo.svg" alt="aml-npu-sdk logo" width="100%">
+</p>
+
 
 ## aml-npu-sdk
 
